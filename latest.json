@@ -29,5 +29,9 @@
   "size": 602723327,
   "sha256": "7e521908629303b9c745da435cfc80ea0cbc47333fc5083e2f908b29d4b271ec",
   "unpacked": 717785709
+ },
+ "android": {
+  "version": "0.9.15",
+  "page": "https://cookie0703.github.io/echo-records/#get"
  }
 }
