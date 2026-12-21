@@ -1,0 +1,33 @@
+{
+ "version": "0.9.15",
+ "date": "2026-12-22",
+ "notes": {
+  "zh": [
+   "手機版可以從主頁回報問題",
+   "Android 有新版本時會在主頁提醒",
+   "修正視窗很小時光暈一直出錯的問題",
+   "換上更清楚的新圖示"
+  ],
+  "en": [
+   "Report a problem from the title screen on mobile",
+   "On Android, the title screen tells you when a new version is out",
+   "Fixed repeated glow errors when the window is very small",
+   "A new, sharper icon"
+  ]
+ },
+ "report_url": "https://echo-records.duckdns.org/report",
+ "launcher_version": 2,
+ "launcher_page": "https://cookie0703.github.io/echo-records/#get",
+ "win": {
+  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.15/EchoRecords_Win_0.9.15_df76f3d8.zip",
+  "size": 587486785,
+  "sha256": "df76f3d8c82ce368e6179c14a5266fcb8e181b4254dedb174ebd02acf222d3cb",
+  "unpacked": 672236392
+ },
+ "mac": {
+  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.15/EchoRecords_Mac_0.9.15_7e521908.zip",
+  "size": 602723327,
+  "sha256": "7e521908629303b9c745da435cfc80ea0cbc47333fc5083e2f908b29d4b271ec",
+  "unpacked": 717785709
+ }
+}

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>迴聲唱片行 Echo Records</title>
+<meta name="description" content="只在凌晨零點到四點營業的唱片行，上門的是放不下一首歌的亡魂。四季二十四夜的劇情解謎遊戲，Windows 與 Mac 公開 Beta 測試中。">
+<meta property="og:url" content="https://cookie0703.github.io/echo-records/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="迴聲唱片行 Echo Records">
+<meta property="og:description" content="有些歌，是用來說再見的。Windows 與 Mac 公開 Beta 測試中。">
+<meta property="og:image" content="https://cookie0703.github.io/echo-records/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120c0b">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" as="font" type="font/woff" href="fonts/genryu-b.woff" crossorigin>
+<style>
+@font-face{font-family:GenRyu;src:url(fonts/genryu-m.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:GenRyu;src:url(fonts/genryu-b.woff) format("woff");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#120c0b;--wood:#24160f;--line:#5d432b;--ink:#f3e6cf;--dim:#c2ae93;--cream:#ffe3ae;--neon:#f08fd8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.8 GenRyu,"Songti TC","Noto Serif TC","PMingLiU",Georgia,serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--cream)}
+h1,h2,h3,p,dl,dd,ol{margin:0}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.2;color:var(--cream);text-wrap:balance}
+h3{font-size:clamp(21px,2.2vw,26px);line-height:1.35;color:var(--cream)}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
+.in{max-width:1240px;margin-inline:auto}
+.pad{padding-inline:max(5vw,18px,env(safe-area-inset-left,0px)) max(5vw,18px,env(safe-area-inset-right,0px))}
+button,.btn{font:inherit;cursor:pointer;color:inherit;min-height:44px}
+
+header{position:fixed;inset:0 0 auto;z-index:5;background:linear-gradient(#120c0be6,#120c0b00)}
+header .in{display:flex;align-items:center;gap:22px;height:60px}
+header a{color:var(--ink);text-decoration:none;font-size:16px;line-height:44px}
+header a:hover{color:var(--cream)}
+header a:first-child{margin-right:auto;font-weight:700;font-size:19px}
+#lang{background:none;border:1px solid var(--line);border-radius:4px;padding:0 14px;min-height:36px;font-size:15px}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>picture img{position:absolute;inset:0;width:100%;height:84%;object-fit:cover;object-position:50% 0}
+.hero::after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(#120c0b00,#120c0bb0 40%,var(--bg) 68%)}
+.hero>div{position:relative;z-index:1;width:100%;padding-bottom:clamp(28px,6vh,64px)}
+h1{font-size:clamp(46px,6.6vw,92px);line-height:1.08;color:var(--cream);text-shadow:0 2px 24px #000a}
+.sub{font-size:clamp(19px,2vw,25px);color:var(--ink);margin-top:10px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:10px 26px;border-radius:5px;text-decoration:none;font-weight:700;font-size:18px;line-height:1.3;border:1px solid var(--line);background:#1c120edd;color:var(--ink)}
+.btn:hover{border-color:var(--cream)}
+.main{background:var(--neon);border-color:var(--neon);color:#2a0b22}
+.main:hover{background:#ffb0e8;border-color:#ffb0e8}
+.disc{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#120c0b 0 2px,#c8402f 3px 8px,#000 8.5px 10px,#2c2a2a 10.5px 11px,#000 11.5px);flex:none;position:relative}
+.disc::after{content:"";position:absolute;left:12px;top:7px;width:4px;height:2px;background:var(--cream)}
+.on .disc{animation:spin 1.8s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+
+.story{position:relative;background:#0c0f1b}
+.story>img{width:100%;height:min(56vw,640px);object-fit:cover;object-position:60% 55%;-webkit-mask-image:linear-gradient(#000 62%,#0000);mask-image:linear-gradient(#000 62%,#0000)}
+.story .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);padding-block:clamp(16px,3vw,40px) clamp(56px,8vw,110px)}
+.story p+p{margin-top:1.1em}
+
+.play{background:var(--bg);padding-block:clamp(56px,8vw,110px)}
+.row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4.5vw,72px);align-items:center;margin-top:clamp(36px,5vw,72px)}
+.row:nth-of-type(even)>img{order:2}
+.row:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.row img,.sea img{border-radius:6px;box-shadow:0 0 0 1px var(--line)}
+.row p{margin-top:12px;max-width:26em;color:var(--dim)}
+
+.year{background:var(--wood);padding-block:clamp(56px,8vw,110px)}
+.sea{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:36px}
+.sea img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.sea h3{margin-top:14px}
+.sea p{color:var(--dim)}
+
+.get{position:relative;background:var(--bg)}
+.get>img{width:100%;height:min(48vw,520px);object-fit:cover;object-position:50% 70%;-webkit-mask-image:linear-gradient(#000 55%,#0000);mask-image:linear-gradient(#000 55%,#0000)}
+.get .in{padding-block:8px clamp(56px,8vw,110px)}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:30px}
+.two .btn{width:100%;min-height:64px;font-size:20px}
+.two dl{margin-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px}
+dt{color:var(--dim)}
+.two ol{padding-left:1.3em;margin-top:8px}
+.two h4{margin:22px 0 0;font-size:17px;color:var(--cream)}
+.note{margin-top:14px;color:var(--dim);max-width:44em}
+[aria-disabled=true]{background:#3a2a22;border-color:var(--line);color:var(--dim);pointer-events:none}
+
+.log{background:var(--wood);padding-block:clamp(48px,6vw,84px)}
+.log .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,5vw,80px)}
+.log ul{margin:0;padding-left:1.2em}
+.log li+li{margin-top:4px}
+footer{padding-block:34px 44px;font-size:15px;color:var(--dim)}
+footer .in{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+
+:lang(en) body,html:lang(en) body{line-height:1.65}
+html:lang(en) h1{font-size:clamp(44px,8vw,104px)}
+@media(max-width:760px){
+ header .in{gap:16px}header .hide{display:none}
+ .hero>picture img{object-position:52% 0;height:72%}
+ .hero::after{inset:30% 0 0;background:linear-gradient(#120c0b00,var(--bg) 58%)}
+ .story .in,.row,.row:nth-of-type(even),.two,.log .in{grid-template-columns:minmax(0,1fr)}
+ .row:nth-of-type(even)>img{order:0}
+ .sea{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .act .btn{flex:1 1 100%}
+ .story>img,.get>img{height:64vw}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.on .disc{animation:none}}
+</style>
+</head>
+<body>
+<header class="pad"><div class="in">
+ <a href="#top" data-en="Echo Records">迴聲唱片行</a>
+ <a class="hide" href="#story" data-en="Story">故事</a>
+ <a class="hide" href="#play" data-en="How it plays">玩法</a>
+ <a href="#get" data-en="Download">下載</a>
+ <button id="lang" type="button" lang="en">English</button>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <picture><source media="(max-width:760px)" srcset="img/hero-1100.webp"><img src="img/hero-1920.webp" alt="深夜的唱片行，小澄和黑貓坐在櫃檯後，書櫃前站著一位半透明的客人" data-en-alt="The record shop at night: Cheng and a black cat behind the counter, a half-transparent customer by the shelves" fetchpriority="high"></picture>
+ <div class="pad"><div class="in">
+  <h1 data-en="Echo Records">迴聲唱片行</h1>
+  <p class="sub" data-en="Some songs are for saying goodbye.">有些歌，是用來說再見的。</p>
+  <div class="act">
+   <a class="btn main" id="dl0" href="#get" data-en="Download the free beta">免費下載 Beta 版</a>
+   <button class="btn" id="song" type="button" aria-pressed="false"><span class="disc" aria-hidden="true"></span><span data-en="Play the theme">聽主題曲</span></button>
+  </div>
+ </div></div>
+</section>
+
+<section class="story" id="story">
+ <img src="img/street-1920.webp" srcset="img/street-1100.webp 1100w,img/street-1920.webp 1920w" sizes="100vw" loading="lazy" alt="下雨的深夜街道，唱片行的霓虹招牌亮著" data-en-alt="A rainy street late at night, the shop's neon sign lit">
+ <div class="pad"><div class="in">
+  <h2 data-en="“You're twenty years late.”">「妳遲到了二十年。」</h2>
+  <div>
+   <p data-en="After her grandmother dies, former sound mixer Lin Cheng comes home, planning to sell the shop she left behind: Echo Records.">外婆過世後，前混音師林澄回到老家，打算把外婆留下的「迴聲唱片行」賣掉。</p>
+   <p data-en="At midnight after the funeral, the turntable starts to spin by itself. A black cat jumps onto the counter, opens its mouth, and says exactly that.">告別式那晚的午夜十二點，唱盤自己轉了起來。一隻黑貓跳上櫃台，開口就是那句話。</p>
+   <p data-en="Echo Records, it turns out, is open only from midnight to four. Its customers are the dead who can't let go of one song. They come wrapped in noise, and Cheng has to hear the song they really want, then see them off.">原來迴聲只在凌晨零點到四點營業，上門的是放不下一首歌的亡魂。他們身上纏著聽不清的雜音，小澄得聽出他們真正想聽的那首歌，送他們好好離開。</p>
+   <p data-en="Each guest leaves behind one fragment of melody: a piece of her grandmother's unfinished song.">每送走一位客人，就會留下一枚旋律碎片——那是外婆〈未完的歌〉的片段。</p>
+  </div>
+ </div></div>
+</section>
+
+<section class="play pad" id="play"><div class="in">
+ <h2 data-en="Listen closely, then decide what to say">先聽清楚，再決定怎麼說</h2>
+ <div class="row"><img src="img/mixer-1100.webp" width="1100" height="619" loading="lazy" alt="混音台：推桿、頻率旋鈕和一張筆記" data-en-alt="The mixing desk: faders, frequency knobs and a page of notes"><div>
+  <h3 data-en="Find the clues inside the noise">聽出雜音裡的線索</h3>
+  <p data-en="Pull the noise apart with faders and frequency knobs. Every track you hear clearly gives you another clue card.">用推桿和頻率旋鈕拆開雜音，每聽清一條音軌，就多一張線索卡。</p></div></div>
+ <div class="row"><img src="img/memory-1100.webp" width="1100" height="619" loading="lazy" alt="一九七八年的那卡西舞台，兩個人在燈下表演" data-en-alt="A 1978 nakasi stage, two musicians under the lights"><div>
+  <h3 data-en="Go back to the night they can't let go of">回到他們放不下的那一晚</h3>
+  <p data-en="Play the song and step into the guest's memory to find the person they really want to say goodbye to.">放出那首歌，回到客人的記憶裡，找出他真正想告別的人。</p></div></div>
+ <div class="row"><img src="img/counter-1100.webp" width="1100" height="619" loading="lazy" alt="老卡座和三位數計數器" data-en-alt="An old cassette deck with a three-digit counter"><div>
+  <h3 data-en="Find one song on a whole tape">從整卷錄音帶裡找出那一首</h3>
+  <p data-en="The old deck's counter has only three digits. Work out the position from the clues on the note.">老卡座的計數器只有三位數，靠紙條上的線索推算帶位。</p></div></div>
+ <div class="row"><img src="img/choice-1100.webp" width="1100" height="619" loading="lazy" alt="騎樓下，阿芳問這間店打算怎麼辦，兩個限時選項" data-en-alt="Under the arcade, A-Fang asks what will become of the shop; two timed replies"><div>
+  <h3 data-en="Some answers last only a few seconds">有些話只有幾秒可以回答</h3>
+  <p data-en="Timed choices, and the words you say out loud, change how each guest leaves.">限時選項、說出口的話，都會改變客人怎麼離開。</p></div></div>
+</div></section>
+
+<section class="year pad"><div class="in">
+ <h2 data-en="Four seasons, twenty-four nights, more than one ending">四季二十四夜，多重結局</h2>
+ <div class="sea">
+  <div><img src="img/spring-1100.webp" loading="lazy" style="object-position:42% 50%" alt="雨夜的計程車裡" data-en-alt="Inside a taxi on a rainy night"><h3 data-en="Spring">春</h3><p data-en="Learning to listen">學會聽</p></div>
+  <div><img src="img/summer-1100.webp" loading="lazy" alt="坐滿賓客的歌廳" data-en-alt="A music hall full of guests"><h3 data-en="Summer">夏</h3><p data-en="Hearing others">聽見別人</p></div>
+  <div><img src="img/autumn-1100.webp" loading="lazy" alt="練團室" data-en-alt="A band's rehearsal room"><h3 data-en="Autumn">秋</h3><p data-en="Hearing family">聽見家人</p></div>
+  <div><img src="img/winter-1100.webp" loading="lazy" alt="過年時的唱片行" data-en-alt="The shop at Lunar New Year"><h3 data-en="Winter">冬</h3><p data-en="Hearing yourself">聽見自己</p></div>
+ </div>
+</div></section>
+
+<section class="get" id="get">
+ <img src="img/alley-1920.webp" srcset="img/alley-1100.webp 1100w,img/alley-1920.webp 1920w" sizes="100vw" loading="lazy" alt="黃昏的三十七巷，小澄、一隻狗和腳踏車" data-en-alt="Lane 37 at dusk: Cheng, a dog and a bicycle">
+ <div class="pad"><div class="in">
+  <h2 data-en="Download the beta">下載 Beta 版</h2>
+  <p class="note" data-en="On Windows and Mac, get the small launcher first. It downloads the game (about 560 MB), checks for updates each time you open it, and lets you send us a problem report. On Android, you download the game itself.">Windows 和 Mac 先下載啟動器，由它下載遊戲（約 560 MB）。每次打開都會檢查有沒有新版本，遇到問題也可以從裡面回報。Android 直接下載遊戲。</p>
+  <div class="two">
+   <div><a class="btn main" id="win" href="#get" data-en="Download for Windows">下載 Windows 版</a>
+    <dl><dt data-en="System">系統</dt><dd data-en="64-bit Windows 10 or 11">64 位元 Windows 10、11</dd><dt data-en="Launcher">啟動器</dt><dd>49 MB</dd></dl>
+    <h4 data-en="First time you open it">第一次打開</h4>
+    <ol><li data-en="Unzip the file, then open EchoRecordsLauncher.">解壓縮後，打開 EchoRecordsLauncher。</li><li data-en="If Windows shows a blue warning, choose More info, then Run anyway.">如果出現藍色的警告視窗，按「其他資訊」，再按「仍要執行」。</li></ol></div>
+   <div><a class="btn main" id="mac" href="#get" data-en="Download for Mac">下載 Mac 版</a>
+    <dl><dt data-en="System">系統</dt><dd data-en="macOS 11 or later (Apple silicon), 10.13 or later (Intel)">macOS 11 以上（Apple 晶片）、10.13 以上（Intel）</dd><dt data-en="Launcher">啟動器</dt><dd>69 MB</dd></dl>
+    <h4 data-en="First time you open it">第一次打開</h4>
+    <ol><li data-en="Unzip the file and open it. macOS will block it once.">解壓縮後打開，系統會先擋下來一次。</li><li data-en="Go to System Settings, Privacy & Security, scroll down and choose Open Anyway.">到「系統設定 → 隱私權與安全性」，往下捲，按「強制打開」。</li></ol></div>
+   <div><a class="btn main" id="android" href="#get" data-en="Download for Android">下載 Android 版</a>
+    <dl><dt data-en="System">系統</dt><dd data-en="Android 7 or later">Android 7 以上</dd><dt data-en="Game">遊戲</dt><dd data-en="About 350 MB">約 350 MB</dd></dl>
+    <h4 data-en="First time you open it">第一次打開</h4>
+    <ol><li data-en="Open the downloaded file. If asked, allow your browser to install unknown apps.">打開下載的檔案。系統詢問時，允許瀏覽器安裝不明的應用程式。</li><li data-en="If Play Protect shows a warning, choose More details, then Install anyway.">如果 Play 安全防護跳出提醒，按「更多詳細資料」，再按「仍要安裝」。</li></ol></div>
+  </div>
+  <p class="note" data-en="These warnings appear because the beta isn't signed with a paid developer certificate yet. Only download it from this page.">會出現這些提醒，是因為 Beta 版還沒有付費的開發者簽章。請只從這個頁面下載。</p>
+ </div></div>
+</section>
+
+<section class="log pad"><div class="in">
+ <h2><span data-en="What's new in">更新內容</span> <span id="ver">0.9.14</span></h2>
+ <ul>
+  <li data-en="New typeface throughout the game">全遊戲換成源流明體</li>
+  <li data-en="New Album on the title screen for scenes you've unlocked">主頁新增相冊，可以重看解鎖的畫面</li>
+  <li data-en="Three graphics levels to choose from">畫質可以選極致、標準、流暢</li>
+  <li data-en="Character shadows and shading now follow the scene's light">角色的陰影和明暗跟著場景燈光</li>
+  <li data-en="Custom key bindings; press H to hide the text box">可以自訂按鍵，按 H 隱藏對話框</li>
+  <li data-en="Traditional Chinese and English">支援繁體中文與英文</li>
+ </ul>
+</div></section>
+</main>
+
+<footer class="pad"><div class="in"><span>© 2026 迴聲唱片行 Echo Records</span><a href="fonts/OFL.txt" data-en="Typeface: GenRyuMin (SIL Open Font License)">字體：源流明體（SIL Open Font License）</a></div></footer>
+
+<audio id="au" src="audio/theme.m4a" preload="none" loop></audio>
+<script src="config.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],C=window.SITE||{};
+for(const e of all('[data-en]'))e.dataset.zh=e.textContent;
+for(const e of all('[data-en-alt]'))e.dataset.zhAlt=e.alt;
+let en=false;
+function text(){
+  document.documentElement.lang=en?'en':'zh-Hant-TW';
+  for(const e of all('[data-en]'))e.textContent=en?e.dataset.en:e.dataset.zh;
+  for(const e of all('[data-en-alt]'))e.alt=en?e.dataset.enAlt:e.dataset.zhAlt;
+  $('#lang').textContent=en?'中文':'English';$('#lang').lang=en?'zh-Hant':'en';
+  for(const k of['win','mac','android']){const a=$('#'+k);
+    if(C[k]){a.href=C[k];a.removeAttribute('aria-disabled')}
+    else{a.setAttribute('aria-disabled','true');a.removeAttribute('href');const n={win:'Windows',mac:'Mac',android:'Android'}[k];a.textContent=en?n+': coming soon':n+' 版即將開放'}}
+}
+let saved=null;try{saved=localStorage.lang}catch{}
+en=saved?saved=='en':!/^zh/i.test(navigator.language||'zh');
+$('#lang').onclick=()=>{en=!en;try{localStorage.lang=en?'en':'zh'}catch{}text();song()};
+if(C.version)$('#ver').textContent=C.version;
+const au=$('#au'),b=$('#song');au.volume=.6;
+function song(){const p=!au.paused;b.classList.toggle('on',p);b.setAttribute('aria-pressed',p);b.lastElementChild.textContent=p?(en?'Stop the theme':'停止播放'):(en?'Play the theme':'聽主題曲')}
+b.onclick=()=>{if(au.paused)au.play().catch(()=>{});else au.pause()};
+au.onplay=au.onpause=song;
+text();
+}
+</script>
+</body>
+</html>
