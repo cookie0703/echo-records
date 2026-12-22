@@ -1,34 +1,32 @@
 {
- "version": "0.9.15",
+ "version": "0.9.16",
  "date": "2026-12-22",
  "notes": {
   "zh": [
-   "手機版可以從主頁回報問題",
-   "Android 有新版本時會在主頁提醒",
-   "修正視窗很小時光暈一直出錯的問題",
-   "換上更清楚的新圖示"
+   "自動存檔更勤快：換場景、做完選擇、每兩分鐘，以及切到背景或關掉遊戲時都會存",
+   "存檔寫到一半被關掉也不會壞掉",
+   "手機回報會附上這一次遊玩的紀錄和當下位置，問題更好查"
   ],
   "en": [
-   "Report a problem from the title screen on mobile",
-   "On Android, the title screen tells you when a new version is out",
-   "Fixed repeated glow errors when the window is very small",
-   "A new, sharper icon"
+   "Autosave now happens much more often: on scene changes, after choices, every two minutes, and when you switch away or close the game",
+   "Saves can no longer be corrupted if the game closes mid-write",
+   "Mobile reports now include this session's log and where you were, so problems are easier to fix"
   ]
  },
  "report_url": "https://echo-records.duckdns.org/report",
  "launcher_version": 2,
  "launcher_page": "https://cookie0703.github.io/echo-records/#get",
  "win": {
-  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.15/EchoRecords_Win_0.9.15_df76f3d8.zip",
-  "size": 587486785,
-  "sha256": "df76f3d8c82ce368e6179c14a5266fcb8e181b4254dedb174ebd02acf222d3cb",
-  "unpacked": 672236392
+  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.16/EchoRecords_Win_0.9.16_24ab29bf.zip",
+  "size": 587489591,
+  "sha256": "24ab29bf1b2e0985af3c6b13295830e2c945482137bde4e3297dca101d426bdb",
+  "unpacked": 672239656
  },
  "mac": {
-  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.15/EchoRecords_Mac_0.9.15_7e521908.zip",
-  "size": 602723327,
-  "sha256": "7e521908629303b9c745da435cfc80ea0cbc47333fc5083e2f908b29d4b271ec",
-  "unpacked": 717785709
+  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.16/EchoRecords_Mac_0.9.16_18ec5955.zip",
+  "size": 602727998,
+  "sha256": "18ec595591cad956d49591c292cae66054ad1287eef11603b3684e73abef85a5",
+  "unpacked": 717788973
  },
  "android": {
   "version": "0.9.15",
