@@ -1,35 +1,29 @@
 {
- "version": "0.9.16",
+ "version": "0.9.17",
  "date": "2026-12-22",
  "notes": {
   "zh": [
-   "自動存檔更勤快：換場景、做完選擇、每兩分鐘，以及切到背景或關掉遊戲時都會存",
-   "存檔寫到一半被關掉也不會壞掉",
-   "手機回報會附上這一次遊玩的紀錄和當下位置，問題更好查"
+   "拿掉開場的引擎圖示",
+   "Android 從這一版開始，之後的更新可以直接在遊戲裡下載安裝"
   ],
   "en": [
-   "Autosave now happens much more often: on scene changes, after choices, every two minutes, and when you switch away or close the game",
-   "Saves can no longer be corrupted if the game closes mid-write",
-   "Mobile reports now include this session's log and where you were, so problems are easier to fix"
+   "Removed the engine logo at launch",
+   "On Android, future updates can now be downloaded and installed from inside the game"
   ]
  },
  "report_url": "https://echo-records.duckdns.org/report",
  "launcher_version": 2,
  "launcher_page": "https://cookie0703.github.io/echo-records/#get",
  "win": {
-  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.16/EchoRecords_Win_0.9.16_24ab29bf.zip",
-  "size": 587489591,
-  "sha256": "24ab29bf1b2e0985af3c6b13295830e2c945482137bde4e3297dca101d426bdb",
-  "unpacked": 672239656
+  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.17/EchoRecords_Win_0.9.17_5714be6f.zip",
+  "size": 587497696,
+  "sha256": "5714be6ff9a68f4eb39cd42ac085e731b72b28a85b458796720402db2afcafd3",
+  "unpacked": 672246216
  },
  "mac": {
-  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.16/EchoRecords_Mac_0.9.16_18ec5955.zip",
-  "size": 602727998,
-  "sha256": "18ec595591cad956d49591c292cae66054ad1287eef11603b3684e73abef85a5",
-  "unpacked": 717788973
- },
- "android": {
-  "version": "0.9.16",
-  "page": "https://cookie0703.github.io/echo-records/#get"
+  "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.17/EchoRecords_Mac_0.9.17_f0ad7e1b.zip",
+  "size": 602734817,
+  "sha256": "f0ad7e1b2ee9f9a5d9cf047b001d9174d3d00611dea8f07cbd6d1e75c0e6acab",
+  "unpacked": 717795533
  }
 }
