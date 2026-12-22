@@ -25,5 +25,14 @@
   "size": 602734817,
   "sha256": "f0ad7e1b2ee9f9a5d9cf047b001d9174d3d00611dea8f07cbd6d1e75c0e6acab",
   "unpacked": 717795533
+ },
+ "android": {
+  "version": "0.9.17",
+  "page": "https://cookie0703.github.io/echo-records/#get",
+  "apk": {
+   "url": "https://github.com/cookie0703/echo-records/releases/download/v0.9.17/EchoRecords_Android_0.9.17.apk",
+   "size": 368388906,
+   "sha256": "a254429710e8a5fc51c7118d3d7189fb9a90e297b8e714f156af363fb14b246f"
+  }
  }
 }
