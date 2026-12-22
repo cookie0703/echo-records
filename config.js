@@ -3,5 +3,5 @@ window.SITE = {
   version: "0.9.16",
   win: "https://github.com/cookie0703/echo-records/releases/download/launcher/EchoRecordsLauncher_Win.zip",
   mac: "https://github.com/cookie0703/echo-records/releases/download/launcher/EchoRecordsLauncher_Mac.zip",
-  android: "https://github.com/cookie0703/echo-records/releases/download/v0.9.15/EchoRecords_Android_0.9.15.apk"
+  android: "https://github.com/cookie0703/echo-records/releases/download/v0.9.16/EchoRecords_Android_0.9.16.apk"
 };
